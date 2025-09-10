@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyectos</title>
+  <style>
+    .breadcrumbs {
+      list-style: none;
+      display: flex;
+      gap: 8px;
+      font-size: 14px;
+    }
+    .breadcrumbs li a {
+      text-decoration: none;
+      color: blue;
+    }
+    .breadcrumbs li::after {
+      content: ">";
+      margin-left: 8px;
+    }
+    .breadcrumbs li:last-child::after {
+      content: "";
+    }
+  </style>
+</head>
+<body>
+  <ul class="breadcrumbs">
+    <li><a href="index.html">Inicio</a></li>
+    <li>Proyectos</li>
+  </ul>
+
+  <h1>Mis Proyectos</h1>
+  <p>Aquí puedes ver algunos trabajos.</p>
+  <p>Ve a <a href="web.html">Diseño Web</a>.</p>
+</body>
+</html>
